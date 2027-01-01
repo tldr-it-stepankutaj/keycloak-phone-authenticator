@@ -5,7 +5,7 @@
 # Or use: ./build.sh docker
 # =============================================================================
 
-FROM quay.io/keycloak/keycloak:26.8.2
+FROM quay.io/keycloak/keycloak:26.8.4-2
 
 LABEL maintainer="tegadeti"
 LABEL description="Keycloak with Phone Number Authenticator"
